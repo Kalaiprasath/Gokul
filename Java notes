@@ -1,0 +1,32 @@
+package gokul;
+
+import java.util.Scanner;
+
+public class hiiiii {
+	public static void main(String[] args) throws Exception{
+	try (Scanner sc = new Scanner(System.in)) {
+		String name=sc.nextLine();
+		if(name.equals("kalai")) {
+			System.out.println("username "+name);
+		}
+		else {
+			throw new Exception("username not coorrect");
+			
+			}
+	}
+package gokul;
+
+public class lo1111 {
+public static void main(String[] args) {
+	int a[]= {11,12,13,14,15,17,18,19};
+	for(int i=0;i<10;i++) {
+		try {
+			System.out.println(a[i]);
+		}
+		catch(Exception e){
+			System.out.println(e);
+		}
+		
+	}
+}
+}
